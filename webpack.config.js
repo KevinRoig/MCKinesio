@@ -29,7 +29,7 @@ Encore
     .addEntry('contact', './assets/contact.js')
     .addEntry('about_me', './assets/about_me.js')
     .addEntry('dream_machine', './assets/dream_machine.js')
-    .addEntry('gift_card', './assets/gift_card.js')
+    // .addEntry('gift_card', './assets/gift_card.js')
 
     // enables the Symfony UX Stimulus bridge (used in assets/bootstrap.js)
     .enableStimulusBridge('./assets/controllers.json')
